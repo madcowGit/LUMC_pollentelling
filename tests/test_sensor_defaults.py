@@ -19,9 +19,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from custom_components.LUMC_pollentelling.camera import LumcPollenHistoryCamera
-from custom_components.LUMC_pollentelling.const import DOMAIN
-from custom_components.LUMC_pollentelling.sensor import LumcPollenSensor
+from custom_components.lumc_pollentelling.camera import LumcPollenHistoryCamera
+from custom_components.lumc_pollentelling.const import DOMAIN
+from custom_components.lumc_pollentelling.sensor import LumcPollenSensor
 
 
 def test_default_enable_state_for_known_pollen_types() -> None:
