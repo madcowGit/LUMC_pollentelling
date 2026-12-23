@@ -1,5 +1,5 @@
 {
-  "domain": "LUMC_pollentelling",
+  "domain": "lumc_pollentelling",
   "name": "LUMC Pollentelling",
   "codeowners": [
     "@madcowGit"
